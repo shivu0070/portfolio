@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Skills — Shivansh Thakur, AI Engineer</title>
+    <meta name="description" content="What Shivansh Thakur builds: agents and evaluation, document AI, data and backend, real-time voice. Each group links to the project that shows it." />
+    <meta name="theme-color" content="#F3F0E8" />
+    <meta property="og:title" content="Skills — Shivansh Thakur" />
+    <meta property="og:description" content="Agents & evaluation, document AI, data & backend, real-time voice, each with the project that shows it." />
+    <meta property="og:url" content="https://shivu0070.github.io/portfolio/skills/" />
+    <meta property="og:image" content="https://shivu0070.github.io/portfolio/assets/work/fleetview-build.jpg" />
+    <meta property="og:type" content="website" />
+    <link rel="canonical" href="https://shivu0070.github.io/portfolio/skills/" />
+    <link rel="icon" href="../assets/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" />
+    <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="../pages.css" />
+    <script>document.documentElement.classList.add("js");setTimeout(function(){document.documentElement.classList.add("is-ready")},1600)</script>
+    <script src="../script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to Content</a>
+    <header class="site-header" id="top">
+      <nav class="nav wrap" aria-label="Primary">
+        <a class="wordmark" href="../">Shivansh Thakur</a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="../">Home</a></li>
+          <li><a href="../about/">About</a></li>
+          <li><a href="./" aria-current="page">Skills</a></li>
+          <li><a href="../work/">Work</a></li>
+          <li><a href="../#contact">Contact</a></li>
+        </ul>
+        <a class="nav-cv" href="../assets/ShivanshThakur_CV.pdf" download>Download CV</a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span aria-hidden="true"></span><span aria-hidden="true"></span>
+        </button>
+      </nav>
+    </header>
+
+    <main id="main" class="page wrap">
+      <a class="back intro" href="../" style="--d: 0ms">Back to Home</a>
+      <p class="page-kicker intro" style="--d: 60ms">Skills</p>
+      <h1 class="page-title"><span class="ln" style="--d: 120ms"><span>What I can</span></span><span class="ln" style="--d: 230ms"><span><em>build.</em></span></span></h1>
+      <p class="page-lede intro" style="--d: 420ms">
+        Four kinds of system, the tools I used in each, and the project where you can check it.
+      </p>
+
+      <div class="toolkit stagger block" style="--base: 560ms">
+        <section class="kit" aria-labelledby="k1" style="--i: 0">
+          <span class="kit-n" aria-hidden="true">01</span>
+          <h2 id="k1">Agents &amp; Evaluation</h2>
+          <p class="kit-builds">Multi-agent pipelines, and the tests that decide whether their output is right.</p>
+          <ul class="tools">
+            <li>Claude Code subagents<small>7 roles with enforced tool limits</small></li>
+            <li>LangGraph<small>StateGraph, Send fan-out, SQLite checkpoints</small></li>
+            <li>Playwright<small>browser checks run by the evaluator</small></li>
+            <li>Typed tool calling<small>7 tools and a figure verifier</small></li>
+            <li>LLM-as-judge evals<small>25 live questions, 5 must-refuse</small></li>
+            <li>SFT &amp; significance tests<small>mixing sweep, paired bootstrap</small></li>
+          </ul>
+          <div class="shown-in">
+            <p>Shown in</p>
+            <ul>
+              <li><a class="link-arrow" href="../#case-adt">Autonomous Dev Team</a></li>
+              <li><a class="link-arrow" href="../#case-quickshelf">QuickShelf</a></li>
+              <li><a class="link-arrow" href="https://github.com/shivu0070/counseling-feedback/tree/bridge-trial/model_training/bridge" rel="noopener">Fine-Tuning Trial</a></li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="kit" aria-labelledby="k2" style="--i: 1">
+          <span class="kit-n" aria-hidden="true">02</span>
+          <h2 id="k2">Document AI</h2>
+          <p class="kit-builds">Pipelines that turn invoices, certificates and scanned forms into structured fields.</p>
+          <ul class="tools">
+            <li>LightOnOCR-2<small>1B vision model, page to markdown</small></li>
+            <li>llama3.2 3B on Ollama<small>markdown to JSON on a 4 GB GPU</small></li>
+            <li>PyMuPDF &amp; Tesseract OSD<small>page rendering and orientation</small></li>
+            <li>PaddleOCR<small>RC and consignment-note text</small></li>
+            <li>Rule-based extraction<small>ordered detectors, review flags</small></li>
+            <li>Region rules in YAML<small>boxes that scale with the scan</small></li>
+          </ul>
+          <div class="shown-in">
+            <p>Shown in</p>
+            <ul>
+              <li><a class="link-arrow" href="../#case-invoice">Invoice Extractor</a></li>
+              <li><a class="link-arrow" href="https://github.com/shivu0070/rc_extractor_indian" rel="noopener">RC Extractor</a></li>
+              <li><a class="link-arrow" href="https://github.com/shivu0070/consignment-note-ocr" rel="noopener">Consignment OCR</a></li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="kit" aria-labelledby="k3" style="--i: 2">
+          <span class="kit-n" aria-hidden="true">03</span>
+          <h2 id="k3">Data &amp; Backend</h2>
+          <p class="kit-builds">Crawlers, checked metrics and the services and dashboards that serve them.</p>
+          <ul class="tools">
+            <li>Python &amp; SQLite<small>one transaction a search, kill-safe</small></li>
+            <li>Rate-limited HTTP crawling<small>retries, 429 backoff, raw pages kept</small></li>
+            <li>Data checks before display<small>duplicate store, partial days</small></li>
+            <li>SQL &amp; Power BI<small>RFM, CLTV, delivery analysis</small></li>
+            <li>Docker &amp; GitHub Actions<small>CI and CD for the agent team</small></li>
+          </ul>
+          <div class="shown-in">
+            <p>Shown in</p>
+            <ul>
+              <li><a class="link-arrow" href="../#case-quickshelf">QuickShelf</a></li>
+              <li><a class="link-arrow" href="https://github.com/shivu0070/Data-analysis" rel="noopener">Analytics</a></li>
+              <li><a class="link-arrow" href="https://github.com/shivu0070/autonomous-dev-team" rel="noopener">Agent Team CI</a></li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="kit" aria-labelledby="k4" style="--i: 3">
+          <span class="kit-n" aria-hidden="true">04</span>
+          <h2 id="k4">Real-Time Voice</h2>
+          <p class="kit-builds">A voice assistant that listens, answers and can be interrupted, with no cloud calls.</p>
+          <ul class="tools">
+            <li>LiveKit<small>local WebRTC server</small></li>
+            <li>faster-whisper<small>large-v3-turbo on CUDA</small></li>
+            <li>Silero VAD<small>turn-ending and barge-in, on CPU</small></li>
+            <li>Ollama streaming<small>sentence-by-sentence replies</small></li>
+            <li>Piper TTS<small>synthesis prefetched under playback</small></li>
+            <li>Next.js<small>the call interface</small></li>
+          </ul>
+          <div class="shown-in">
+            <p>Shown in</p>
+            <ul>
+              <li><a class="link-arrow" href="../#case-voice">Local Voice AI</a></li>
+              <li><a class="link-arrow" href="https://github.com/shivu0070/local-voice-ai" rel="noopener">Voice AI Repo</a></li>
+            </ul>
+          </div>
+        </section>
+      </div>
+
+      <p class="skills-note">
+        At work I also build FastAPI and PostgreSQL services and computer-vision pipelines (YOLOv8, SORT,
+        PaddleOCR). Those are listed under Professional Experience on the
+        <a class="link-arrow" href="../work/#experience">Work Page</a>
+      </p>
+    </main>
+
+    <footer class="page-footer">
+      <div class="wrap page-footer-top">
+        <h2>Hiring for AI engineering? <em>Let’s talk.</em></h2>
+        <a class="link-arrow" href="mailto:shivanshthakur1708@gmail.com" translate="no">shivanshthakur1708@gmail.com</a>
+      </div>
+      <div class="footer wrap">
+        <span>© <span id="year">2026</span> Shivansh Thakur</span>
+        <span>Mandi, Himachal Pradesh</span>
+        <a href="#top">Back to Top</a>
+      </div>
+    </footer>
+  </body>
+</html>
