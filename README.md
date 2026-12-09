@@ -10,6 +10,9 @@ http://localhost:8000. The site uses plain HTML, CSS and JavaScript; no build st
 ## Maintain
 
 - Edit content in `index.html`, behaviour in `script.js`, and presentation in `styles.css`.
+- Images used by the page live in `assets/work/` (real screenshots from the linked repositories).
+- Design system: warm paper background, Instrument Serif display type, Inter body, JetBrains Mono
+  for labels; one accent colour. Reveal motion is disabled under `prefers-reduced-motion`.
 - The downloadable resume is `assets/ShivanshThakur_CV.pdf`.
 - Keep dates, role titles and metrics consistent with the resume and linked repositories.
 - State the dataset, denominator and measurement scope with evaluation results.

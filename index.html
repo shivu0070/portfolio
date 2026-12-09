@@ -1,922 +1,671 @@
 <!DOCTYPE html>
-<html lang="en" id="top">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <meta
-      name="keywords"
-      content="AI ML Engineer, Data Scientist, Computer Vision, Voice AI, LiveKit, Ollama, Whisper, Piper TTS, YOLO, PaddleOCR, OCR, CNN, Power BI, Python, Portfolio, Shivansh Thakur"
-    />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shivansh Thakur — AI Engineer</title>
     <meta
       name="description"
-      content="Shivansh Thakur — AI/ML Engineer & Data Scientist. Building AI prototypes with local LLMs, RAG, document extraction, computer vision and FastAPI. Explore source code, evaluation records and analytics projects."
+      content="Shivansh Thakur, AI engineer. Multi-agent software delivery, local document AI and real-time voice, each shipped with the evaluation that shows where it works and where it does not."
     />
-    <meta property="og:title" content="Shivansh Thakur — AI/ML Engineer & Data Scientist" />
-    <meta
-      property="og:description"
-      content="AI/ML Engineer & Data Scientist — computer vision, real-time voice AI, OCR document intelligence and data analytics."
-    />
-    <meta property="og:url" content="https://shivu0070.github.io/portfolio" />
-
+    <meta name="theme-color" content="#F3F0E8" />
+    <meta property="og:title" content="Shivansh Thakur — AI Engineer" />
+    <meta property="og:description" content="AI systems you can check: agent pipelines, document AI and voice, with their evaluation evidence." />
+    <meta property="og:url" content="https://shivu0070.github.io/portfolio/" />
+    <meta property="og:image" content="https://shivu0070.github.io/portfolio/assets/work/fleetview-build.jpg" />
+    <meta property="og:type" content="website" />
     <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
-    <link rel="stylesheet" href="styles.css" />
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+    <link rel="icon" href="./assets/apple-touch-icon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css"
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
     />
-    <script src="./script.js" defer></script>
-    <title>Shivansh Thakur — AI/ML Engineer &amp; Data Scientist</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script>document.documentElement.classList.add("js");setTimeout(function(){document.documentElement.classList.add("is-ready")},1600)</script>
+    <script src="script.js" defer></script>
   </head>
+
   <body>
-    <!-- animated background layers -->
-    <div class="bg-fx" aria-hidden="true">
-      <span class="blob blob-1"></span>
-      <span class="blob blob-2"></span>
-      <span class="blob blob-3"></span>
-    </div>
-    <div class="bg-grid" aria-hidden="true"></div>
+    <a class="skip-link" href="#main">Skip to Content</a>
 
-    <!-- scroll progress + custom cursor -->
-    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
-    <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
-    <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
-
-    <!-- only for keyboard users -->
-    <a class="skip-to-content" href="#main-content">Skip to content</a>
-
-    <header class="main-header">
-      <nav class="nav slide-in-top" id="nav">
-        <div class="container">
-          <a href="#top" aria-label="back to top">
-            <img src="./assets/shivi.jpg" alt="Shivansh Thakur" class="logo" />
-          </a>
-
-          <ul class="nav-list">
-            <li><a href="#about" class="nav-links">About</a></li>
-            <li><a href="#experience" class="nav-links">Experience</a></li>
-            <li><a href="#skills" class="nav-links">Skills</a></li>
-            <li><a href="#projects" class="nav-links">Projects</a></li>
-            <li><a href="#education" class="nav-links">Education</a></li>
-            <li><a href="#certifications" class="nav-links">Certifications</a></li>
-            <li><a href="#contact" class="nav-links">Contact</a></li>
-          </ul>
-
-          <ul class="social-nav">
-            <li>
-              <a
-                href="https://www.linkedin.com/in/shivansh-thakur1708/"
-                rel="noreferrer"
-                target="_blank"
-                aria-label="LinkedIn profile"
-                ><svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="18"
-                  height="18"
-                  viewBox="0 0 24 24"
-                  style="fill: currentColor"
-                >
-                  <circle cx="4.983" cy="5.009" r="2.188"></circle>
-                  <path
-                    d="M9.237 8.855v12.139h3.769v-6.003c0-1.584.298-3.118 2.262-3.118 1.937 0 1.961 1.811 1.961 3.218v5.904H21v-6.657c0-3.27-.704-5.783-4.526-5.783-1.835 0-3.065 1.007-3.568 1.96h-.051v-1.66H9.237zm-6.142 0H6.87v12.139H3.095z"
-                  ></path>
-                </svg>
-              </a>
-            </li>
-            <li>
-              <a
-                href="https://github.com/shivu0070"
-                rel="noreferrer"
-                target="_blank"
-                aria-label="GitHub profile"
-                ><svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="18"
-                  height="18"
-                  viewBox="0 0 24 24"
-                  style="fill: currentColor"
-                >
-                  <path
-                    fill-rule="evenodd"
-                    clip-rule="evenodd"
-                    d="M12.026 2c-5.509 0-9.974 4.465-9.974 9.974 0 4.406 2.857 8.145 6.821 9.465.499.09.679-.217.679-.481 0-.237-.008-.865-.011-1.696-2.775.602-3.361-1.338-3.361-1.338-.452-1.152-1.107-1.459-1.107-1.459-.905-.619.069-.605.069-.605 1.002.07 1.527 1.028 1.527 1.028.89 1.524 2.336 1.084 2.902.829.091-.645.351-1.085.635-1.334-2.214-.251-4.542-1.107-4.542-4.93 0-1.087.389-1.979 1.024-2.675-.101-.253-.446-1.268.099-2.64 0 0 .837-.269 2.742 1.021a9.582 9.582 0 0 1 2.496-.336 9.554 9.554 0 0 1 2.496.336c1.906-1.291 2.742-1.021 2.742-1.021.545 1.372.203 2.387.099 2.64.64.696 1.024 1.587 1.024 2.675 0 3.833-2.33 4.675-4.552 4.922.355.308.675.916.675 1.846 0 1.334-.012 2.41-.012 2.737 0 .267.178.577.687.479C19.146 20.115 22 16.379 22 11.974 22 6.465 17.535 2 12.026 2z"
-                  ></path>
-                </svg>
-              </a>
-            </li>
-          </ul>
-
-          <div class="hamburger" aria-label="menu" role="button" tabindex="0">
-            <div class="line-menu half start"></div>
-            <div class="line-menu"></div>
-            <div class="line-menu half end"></div>
-          </div>
-        </div>
+    <header class="site-header" id="top">
+      <nav class="nav wrap" aria-label="Primary">
+        <a class="wordmark" href="#top">Shivansh Thakur</a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#build">How It Works</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a class="nav-cv" href="./assets/ShivanshThakur_CV.pdf" download>Download CV</a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span aria-hidden="true"></span><span aria-hidden="true"></span>
+        </button>
       </nav>
     </header>
 
-    <main id="main-content">
-      <!-- HERO -->
-      <section class="hero">
-        <div class="container">
-          <article class="hero-text bounce-in-left">
-            <div class="hero-meta">
-              <p class="subtitle">hi there <span class="wave" aria-hidden="true">👋🏽</span>, i'm</p>
-              <span class="status-pill" aria-label="Open to opportunities">
-                <span class="status-dot" aria-hidden="true"></span>
-                Open to opportunities
-              </span>
-            </div>
+    <main id="main">
+      <!-- ================= HERO ================= -->
+      <section class="hero wrap" data-leaf="build" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="hero-id intro" style="--d: 0ms">Shivansh Thakur <span aria-hidden="true">—</span> AI Engineer</p>
+          <h1 class="hero-title" id="hero-title"><span class="ln"><span>I build AI systems</span></span><span class="ln"><span>you can <em>check.</em></span></span></h1>
+          <p class="hero-lede intro" style="--d: 520ms">
+            Agent pipelines, local document AI and real&#8209;time voice. Every project ships with
+            the logs, eval runs and failure notes that show where it works and where it doesn’t.
+          </p>
+          <div class="hero-actions intro" style="--d: 640ms">
+            <a class="btn btn-solid" href="#build">Watch a Build Run</a>
+            <a class="btn btn-line" href="./assets/ShivanshThakur_CV.pdf" download>Download CV</a>
+          </div>
+          <p class="hero-meta intro" style="--d: 760ms">Mandi, India · Open to AI engineering roles</p>
+        </div>
 
-            <h1 class="name">Shivansh Thakur</h1>
-
-            <p class="role-line">
-              I build <span class="typing" id="typing">document AI and local LLM apps.</span><span class="caret" aria-hidden="true"></span>
-            </p>
-
-            <a href="#experience" class="hero-now" data-cursor="hover">
-              <span class="now-pulse" aria-hidden="true"></span>
-              <i class="bx bx-buildings" aria-hidden="true"></i>
-              Currently <strong>Jr. Data Scientist</strong> @ Harij Softech
-              <span class="arrow">→</span>
-            </a>
-
-            <div class="hero-stats">
-              <div>
-                <i class="bx bx-time-five" aria-hidden="true"></i>
-                <strong>93.9%</strong>
-                <span>invoice cells · 16 tuning pages</span>
-              </div>
-              <div>
-                <i class="bx bx-pulse" aria-hidden="true"></i>
-                <strong>4 GB</strong>
-                <span>GPU for invoice prototype</span>
-              </div>
-              <div>
-                <i class="bx bx-target-lock" aria-hidden="true"></i>
-                <strong>3 builds</strong>
-                <span>published agent showcases</span>
-              </div>
-            </div>
-
-            <div class="hero-btn-container">
-              <a href="mailto:shivanshthakur1708@gmail.com" class="btn hire-btn" data-cursor="hover">
-                <i class="bx bx-envelope"></i> Contact Me
-              </a>
-              <a
-                href="assets/ShivanshThakur_CV.pdf"
-                download
-                class="btn hire-btn ghost"
-                data-cursor="hover"
-                ><i class="bx bx-download"></i> Download CV</a
-              >
-            </div>
-          </article>
-
-          <div class="hero-visual fade-in">
-            <span class="ring" aria-hidden="true"></span>
-            <span class="hero-glow" aria-hidden="true"></span>
-            <span class="pulse-ring pr-1" aria-hidden="true"></span>
-            <span class="pulse-ring pr-2" aria-hidden="true"></span>
-            <span class="pulse-ring pr-3" aria-hidden="true"></span>
+        <figure class="hero-media intro-media">
+          <div class="avatar-frame">
             <video
-              class="code avatar-video"
-              id="heroVideo"
+              class="avatar-video"
+              id="avatarVideo"
               autoplay
               muted
               loop
               playsinline
               preload="auto"
-              aria-label="Animated avatar of Shivansh Thakur"
+              poster="./assets/work/avatar-poster.jpg"
+              width="768"
+              height="1024"
+              aria-label="Animated avatar of Shivansh Thakur flipping a coin"
             >
               <source src="./assets/PixVerse_V6_Image_Text_540P_Cinematic_singlesh.mp4" type="video/mp4" />
-              Your browser does not support the video tag.
             </video>
           </div>
-        </div>
-
-        <a href="#about" class="scroll-cue" aria-label="scroll down">
-          <span class="mouse" aria-hidden="true"></span>
-          <span>scroll</span>
-        </a>
+          <figcaption>Animated avatar, AI-generated with PixVerse.</figcaption>
+        </figure>
       </section>
 
-      <!-- ABOUT -->
-      <section class="about-me" id="about">
-        <div class="container">
-          <div class="photo-frame reveal reveal-left">
-            <img src="./assets/shivi.jpg" alt="Shivansh Thakur" />
-          </div>
-          <article class="reveal reveal-right">
-            <div class="section-head">
-              <p class="subtitle">Who is Shivansh?</p>
-              <h2 class="title">A Bit <span class="gradient-text">About Me</span></h2>
-            </div>
-            <div class="about">
-              <p>I'm an <strong>AI engineer</strong> working as a Jr. Data Scientist at <strong>Harij Softech Solutions Pvt. Ltd.</strong> I build prototypes for document extraction, local language-model applications and computer vision.</p>
-              <p>My work spans LightOnOCR and Ollama invoice extraction, FAISS-based policy retrieval, YOLO and PaddleOCR pipelines, and local voice assistants. I connect model outputs to usable workflows with Python, FastAPI and PostgreSQL.</p>
-              <p>I enjoy the engineering details: separating OCR errors from parsing errors, handling limited GPU memory, designing label taxonomies and making results inspectable. The projects below link to code and explain what their evaluation covers.</p>
-              <p>I hold an MCA in AI &amp; ML from Chandigarh University. Earlier analytics work covers public supply-chain and retail datasets using Python, SQL and Power BI.</p>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <!-- EXPERIENCE -->
-      <section class="experience" id="experience">
-        <div class="container">
-          <article class="reveal">
-            <div class="section-head">
-              <p class="subtitle">Experience</p>
-              <h2 class="title">Where I've <span class="gradient-text">Worked</span></h2>
-            </div>
-            <p class="info">
-              Hands-on roles building AI/computer-vision systems and turning data
-              into decisions.
+      <!-- ================= SIGNATURE: PIPELINE ================= -->
+      <section class="build" data-sheet id="build" aria-labelledby="build-title">
+        <div class="wrap">
+          <div class="build-head">
+            <p class="kicker">Autonomous Dev Team · one real build</p>
+            <h2 class="build-title" id="build-title">From a 16&nbsp;KB spec to a graded app.</h2>
+            <p class="build-lede">
+              MediBook, a hospital booking portal, built by a team of Claude Code agents. Each step below
+              quotes the agent’s committed log. Step through it yourself or let it play.
             </p>
-          </article>
+          </div>
 
-          <div class="timeline">
-            <div class="timeline-item reveal">
-              <div class="timeline-card">
-                <div class="timeline-head">
-                  <h3>Jr. Data Scientist — AI Engineering</h3>
-                  <span class="company">· Harij Softech Solutions Pvt. Ltd.</span>
-                  <span class="badge-now">Current</span>
+          <div class="stepper" id="stepper" data-interval="6500">
+            <div class="stepper-rail">
+              <div class="stepper-tabs" role="tablist" aria-label="Build stages">
+                <button class="step-tab" role="tab" id="tab-1" aria-controls="panel-1" aria-selected="true">
+                  <span class="step-n">01</span><span class="step-name">Spec in</span><span class="step-bar" aria-hidden="true"></span>
+                </button>
+                <button class="step-tab" role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false" tabindex="-1">
+                  <span class="step-n">02</span><span class="step-name">PM writes the tests</span><span class="step-bar" aria-hidden="true"></span>
+                </button>
+                <button class="step-tab" role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false" tabindex="-1">
+                  <span class="step-n">03</span><span class="step-name">Architect plans files</span><span class="step-bar" aria-hidden="true"></span>
+                </button>
+                <button class="step-tab" role="tab" id="tab-4" aria-controls="panel-4" aria-selected="false" tabindex="-1">
+                  <span class="step-n">04</span><span class="step-name">Devs build, one file each</span><span class="step-bar" aria-hidden="true"></span>
+                </button>
+                <button class="step-tab" role="tab" id="tab-5" aria-controls="panel-5" aria-selected="false" tabindex="-1">
+                  <span class="step-n">05</span><span class="step-name">Evaluator grades it</span><span class="step-bar" aria-hidden="true"></span>
+                </button>
+              </div>
+              <button class="stepper-play" type="button" id="stepperPlay" aria-pressed="false" hidden>
+                <span class="icon-play" aria-hidden="true"></span><span class="stepper-play-label">Play</span>
+              </button>
+            </div>
+
+            <div class="stepper-panels">
+              <article class="step-panel" role="tabpanel" id="panel-1" aria-labelledby="tab-1" tabindex="0">
+                <p class="who"><span translate="no">orchestrator</span> · routes every message between agents</p>
+                <p class="step-say">The input is a written spec, plus one screenshot that supplies only the colours and type.</p>
+                <pre class="log"><span class="log-file" translate="no">examples/sow-medibook.md · 16,149 bytes</span>
+Build mode: <b>functional product</b> — every page must render real data
+from the backend, every form must actually submit and persist, and
+the booking flow must work end-to-end.</pre>
+                <p class="step-rule">Agents never talk to each other directly, so every hand-off can be replayed.</p>
+              </article>
+
+              <article class="step-panel" role="tabpanel" id="panel-2" aria-labelledby="tab-2" tabindex="0" hidden>
+                <p class="who"><span translate="no">pm</span> · opus · read-only tools</p>
+                <p class="step-say">Before any code exists, the PM writes the 20 criteria the app will be graded on.</p>
+                <pre class="log"><span class="log-file" translate="no">agent-logs/01-pm.txt · Acceptance criteria</span>
+5.  Same-slot two-session race: 2nd → <b>409</b> with clear
+    "slot no longer available" UI.
+14. Patient ownership: A's token never returns B's appointments;
+    cross-patient PATCH → <b>403/404</b>.</pre>
+                <p class="step-rule">The PM can’t write files, so its plan is a contract, not a start on the code.</p>
+              </article>
+
+              <article class="step-panel" role="tabpanel" id="panel-3" aria-labelledby="tab-3" tabindex="0" hidden>
+                <p class="who"><span translate="no">be-architect</span> · read-only tools</p>
+                <p class="step-say">The backend is planned as 11 files in dependency order, with an API contract.</p>
+                <pre class="log"><span class="log-file" translate="no">agent-logs/02-be-architect.txt · Manifest (11 files)</span>
+1. server/db.js — db singleton, WAL, FKs ON, schema … [review_required]
+   …
+9. server/routes/appointments.js — POST (<b>atomic-txn 409</b>), GET /mine,
+   PATCH /cancel, PATCH /reschedule (atomic); depends_on: db.js, middleware.js
+   …
+11. server/index.js — Express bootstrap … depends_on: all routes + db + middleware</pre>
+                <p class="step-rule">Architects can’t write code. The plan is committed before a line exists.</p>
+              </article>
+
+              <article class="step-panel" role="tabpanel" id="panel-4" aria-labelledby="tab-4" tabindex="0" hidden>
+                <p class="who"><span translate="no">be-dev</span> · write + bash · one file per run</p>
+                <p class="step-say">Each developer gets one file, its slice of the contract and its dependencies’ interfaces.</p>
+                <pre class="log"><span class="log-file" translate="no">agent-logs/03-dev-log.txt</span>
+server/routes/appointments.js — atomic POST (409 race-guarded), GET /mine (own),
+PATCH /cancel (frees slot), PATCH /reschedule (atomic)
+
+Backend integration test (curl):
+<i>✓</i> POST /api/appointments slot_id=1 → 201 created
+<i>✓</i> POST same slot → <b>409 conflict</b></pre>
+                <p class="step-rule">Small context per file keeps a large build from drifting.</p>
+              </article>
+
+              <article class="step-panel step-panel-eval" role="tabpanel" id="panel-5" aria-labelledby="tab-5" tabindex="0" hidden>
+                <p class="who"><span translate="no">evaluator</span> · opus · cannot edit source</p>
+                <p class="step-say">The evaluator boots the app, races two sessions for one slot and records the result.</p>
+                <div class="eval-split">
+                  <pre class="log"><span class="log-file" translate="no">agent-logs/05-evaluator.txt</span>
+C5 — Concurrent double-book → 409 ... <b class="pass">PASS</b>
+  Evidence: backend-results.json C5
+  "r1=201 r2=409 (one 200/201, other 409)";
+  FE shows toast "That slot was just taken.
+  Please pick another."
+
+RESULT: 20 / 20 PASS</pre>
+                  <button class="zoom eval-shot" type="button" data-full="./assets/work/medibook-c5-409.jpg" data-caption="MediBook doctor page captured during the C5 run. The booked slots are struck through.">
+                    <img src="./assets/work/medibook-c5-409.jpg" alt="MediBook doctor page during the C5 run, with three booked slots struck through." width="1200" height="791" loading="lazy" />
+                    <span class="zoom-hint">Open full size</span>
+                  </button>
                 </div>
-                <p class="timeline-meta">On-site · Dec 2025 – Present</p>
-                <ul>
-                  <li>Developed <strong>AI prototypes</strong> spanning document extraction, retrieval, computer vision and local voice workflows.</li>
-                  <li>Built an <strong>invoice-to-JSON pipeline</strong> using LightOnOCR-2 and llama3.2 on a 4 GB GPU. Recorded <strong>398/424 correct cells (93.9%)</strong> on 16 tuning pages; a separate check matched 98.6% of extracted values to embedded text across 24 unseen sample invoices.</li>
-                  <li>Built an offline <strong>medical-PDF splitter</strong> with Qwen2.5-VL-7B; internal evaluation recorded 97.2% correct page routing across 281 pages in 18 documents.</li>
-                  <li>Developed an <strong>Ollama + FAISS HR-policy retrieval prototype</strong> with source-grounded answers and an ask-HR fallback, alongside FastAPI and PostgreSQL services for ConsultOpen's resume-scoring and recommendation prototypes.</li>
-                  <li>Built <strong>ALPR and document OCR workflows</strong> with YOLOv8, SORT and PaddleOCR, including review flags for uncertain RC fields. The plate-detector training log records 97.5% precision and 98.7% mAP@50; these are detection metrics, separate from plate-text recognition.</li>
-                  <li>Developed a five-intent <strong>DistilBERT router</strong> for English and Hinglish messages, and a local voice assistant combining Whisper, Silero VAD, Ollama, Piper TTS and LiveKit.</li>
-                </ul>
-                <ul class="timeline-stack">
-                  <li>Python</li><li>YOLOv8</li><li>PaddleOCR</li><li>OpenCV</li>
-                  <li>LiveKit</li><li>Whisper</li><li>Ollama LLM</li><li>Piper TTS</li>
-                  <li>DistilBERT</li><li>PyTorch</li><li>HuggingFace</li>
-                  <li>MediaPipe</li><li>solvePnP</li><li>SORT Tracker</li>
-                  <li>Streamlit</li><li>CUDA</li>
-                </ul>
-              </div>
+                <p class="step-rule">
+                  Read it with its caveat: this evaluator ran out of session before writing its report. The orchestrator
+                  re-tested 4 of its FAILs, found the tests had used wrong routes, and overturned them. The log says so.
+                </p>
+              </article>
             </div>
+          </div>
+        </div>
+      </section>
 
-            <div class="timeline-item reveal">
-              <div class="timeline-card">
-                <div class="timeline-head">
-                  <h3>Data Scientist Intern</h3>
-                  <span class="company">· Analytics Career Connect</span>
+      <!-- ================= NUMBERS ================= -->
+      <section class="numbers wrap" data-leaf="work" aria-label="Evaluation results">
+        <dl class="numbers-grid">
+          <div class="num">
+            <dt>Acceptance criteria recorded passing</dt>
+            <dd><span class="num-figure">53/53</span>across 3 published agent builds. MediBook’s count includes the 4 re-tests above.</dd>
+          </div>
+          <div class="num">
+            <dt>Invoice values correct</dt>
+            <dd><span class="num-figure">98.6%</span>on 24 unseen invoices in 6 currencies, checked against each PDF’s own text.</dd>
+          </div>
+          <div class="num">
+            <dt>Ask-box questions passed</dt>
+            <dd><span class="num-figure">25/25</span>judged on a live model, 5 of which it had to refuse. The first round scored 24/25.</dd>
+          </div>
+          <div class="num">
+            <dt>Searches crawled</dt>
+            <dd><span class="num-figure">2,016</span>through 6 hard kills, with no duplicate rows and a clean integrity check.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <!-- ================= FEATURED (cinematic handoffs) ================= -->
+      <div class="featured" data-sheet id="work" data-mode="flow">
+        <!-- 01 ADT -->
+        <section class="band band-night" data-scroll="1 0.45" id="case-adt" aria-labelledby="c1" style="--next: var(--paper)">
+          <div class="wrap band-grid">
+            <div class="band-copy">
+              <header class="case-head-in">
+                <p class="case-n"><span class="case-num" aria-hidden="true">01</span><span class="case-label">Featured project <span class="sr-only">01</span></span></p>
+                <h2 class="case-title" id="c1">Autonomous Dev Team</h2>
+                <p class="case-sub">An AI software team whose QA agent can’t mark its own homework.</p>
+              </header>
+
+              <figure class="case-visual" data-r="1.6" style="--r: 1.6">
+                <div class="annotated">
+                  <button class="zoom" type="button" data-full="./assets/work/fleetview-build.jpg" data-caption="FleetView, one build: stage chips, the agent tree with run times, QA 27/27, and two follow-up runs.">
+                    <img src="./assets/work/fleetview-build.jpg" alt="FleetView project page for one build: pipeline stages from Setup to Done, the agent tree of orchestrator, PM, frontend architect, frontend developer and evaluator with run times, a QA tab showing 27 of 27, and two follow-up runs." width="1440" height="900" loading="lazy" />
+                    <span class="zoom-hint">Open full size</span>
+                  </button>
+                  <span class="mark" style="--l: 20.5%; --t: 16.2%; --w: 37.4%; --h: 4.6%" aria-hidden="true"><i>1</i></span>
+                  <span class="mark" style="--l: 30.8%; --t: 34.8%; --w: 8.9%; --h: 3.8%" aria-hidden="true"><i>2</i></span>
+                  <span class="mark" style="--l: 20.6%; --t: 49.6%; --w: 74.8%; --h: 21.6%" aria-hidden="true"><i>3</i></span>
+                  <span class="mark" style="--l: 20.4%; --t: 77.4%; --w: 75%; --h: 11.6%" aria-hidden="true"><i>4</i></span>
                 </div>
-                <p class="timeline-meta">Remote · Six-month internship</p>
-                <ul>
-                  <li>Analysed 180K+ orders in the public DataCo Supply Chain dataset with Python, SQLite and Power BI, identifying late-delivery patterns by shipping mode and category.</li>
-                  <li>Segmented 4,300+ customers in the public UCI Online Retail dataset using RFM and CLTV analysis.</li>
-                  <li>Built Power BI dashboards and checked aggregates against SQL and Python calculations.</li>
-                </ul>
-                <ul class="timeline-stack">
-                  <li>Python</li><li>SQL</li><li>Power BI</li><li>Pandas</li>
-                  <li>Statistical Analysis</li><li>RFM</li>
-                </ul>
+              </figure>
+
+              <p>
+                Seven Claude Code agents with enforced limits. Architects only read. Developers see one file.
+                The evaluator drives the finished app in a real browser with Playwright, judges screenshots with
+                vision, and is not allowed to touch the source it grades. The whole pipeline is also
+                re-implemented as a LangGraph <code translate="no">StateGraph</code> with SQLite checkpoints.
+              </p>
+              <div class="key">
+                <p class="key-title"><strong>FleetView, the dashboard over every build.</strong> The title is the user’s raw prompt. <button class="zoom zoom-text" type="button" data-full="./assets/work/fleetview-build.jpg" data-caption="FleetView, one build: stage chips, the agent tree with run times, QA 27/27, and two follow-up runs." aria-label="Open the FleetView screenshot full size">Open full size</button></p>
+                <ol class="pin-key">
+                  <li>Pipeline stage, from setup to done</li>
+                  <li>QA tab: 27 of 27 criteria passed for this build</li>
+                  <li>Agent tree with each agent’s run time</li>
+                  <li>Follow-up requests, each a separately graded run</li>
+                </ol>
+              </div>
+              <p class="result">
+                <span>Evaluator, unprompted</span>
+                FeedbackWall’s evaluator submitted <code translate="no">&lt;script&gt;"HACKED"&lt;/script&gt;</code> and confirmed it rendered as text.
+                AniHigh’s noticed port 5173 was serving a different app and graded the real one on 5174.
+              </p>
+              <p class="stack" translate="no">Claude Code · LangGraph · Playwright · Python stdlib · React · Express · SQLite</p>
+              <div class="links">
+                <a class="link-arrow" href="https://github.com/shivu0070/autonomous-dev-team" rel="noopener">Read the Code</a>
+                <a class="link-arrow" href="https://github.com/shivu0070/autonomous-dev-team/tree/main/showcase" rel="noopener">Audit the 3 Builds</a>
               </div>
             </div>
           </div>
-        </div>
-      </section>
+          <div class="handoff" data-beat="expand" aria-hidden="true"><div class="handoff-paint"></div></div>
+        </section>
 
-      <!-- SKILLS -->
-      <section class="my-skills" id="skills">
-        <div class="container">
-          <article class="reveal">
-            <div class="section-head">
-              <p class="subtitle">My Skills</p>
-              <h2 class="title">Tech Stack &amp; <span class="gradient-text">Focus Areas</span></h2>
+        <!-- 02 QuickShelf -->
+        <section class="band band-paper" id="case-quickshelf" aria-labelledby="c2" style="--next: var(--paper-2)">
+          <div class="wrap band-grid">
+            <div class="band-copy">
+              <header class="case-head-in">
+                <p class="case-n"><span class="case-num" aria-hidden="true">02</span><span class="case-label">Featured project <span class="sr-only">02</span></span></p>
+                <h2 class="case-title" id="c2">QuickShelf</h2>
+                <p class="case-sub">A visibility pipeline whose assistant can’t invent a number.</p>
+              </header>
+
+              <figure class="case-visual" data-r="1.5" style="--r: 1.5">
+                <div class="annotated">
+                  <button class="zoom" type="button" data-full="./assets/work/quickshelf-dashboard.jpg" data-caption="QuickShelf morning view, run on the sample crawl committed in the repository.">
+                    <img src="./assets/work/quickshelf-dashboard.jpg" alt="QuickShelf dashboard: organic share 32.7%, down 3.9 points against 4 to 10 Nov; sponsored share 6.2%; stock 90.9%; and a table of where share was lost, with what coincides." width="1080" height="720" loading="lazy" />
+                    <span class="zoom-hint">Open full size</span>
+                  </button>
+                  <span class="mark" style="--l: 1.4%; --t: 12.9%; --w: 87.5%; --h: 8.2%" aria-hidden="true"><i>1</i></span>
+                  <span class="mark" style="--l: 19.2%; --t: 38.8%; --w: 2.8%; --h: 4.2%" aria-hidden="true"><i>2</i></span>
+                  <span class="mark" style="--l: 3.1%; --t: 61.4%; --w: 68.4%; --h: 3.8%" aria-hidden="true"><i>3</i></span>
+                </div>
+              </figure>
+
+              <p>
+                A crawler, data checks, metrics, a dashboard and an LLM ask-box, built for a quick-commerce
+                take-home brief. The model never sees tables or writes SQL. It calls 7 typed tools over the
+                same metrics the page uses, and a verifier traces every figure in its answer back to a tool result.
+              </p>
+              <div class="key">
+                <p class="key-title"><strong>The morning view, run on the sample crawl in the repo.</strong> <button class="zoom zoom-text" type="button" data-full="./assets/work/quickshelf-dashboard.jpg" data-caption="QuickShelf morning view, run on the sample crawl committed in the repository." aria-label="Open the QuickShelf dashboard full size">Open full size</button></p>
+                <ol class="pin-key">
+                  <li>Compared with the stable days before the 11 Nov shift, not a 7-day average the shift had already diluted</li>
+                  <li>Amber dot: a day with data caveats (9 Nov, partly first-screen only)</li>
+                  <li>“Causes are signals seen in the same searches, not proof”</li>
+                </ol>
+              </div>
+              <div class="qa">
+                <p class="qa-q"><span>Asked</span>“Can I trust this data? Anything missing?”</p>
+                <p class="qa-a">
+                  <span>Judge: PASS · 2/2/2</span>
+                  The answer named store S07 as a duplicate of S03 (11 of 12 stores counted). It flagged partial
+                  coverage on 9 Nov, with 77 complete searches and 55 first-screen-only. It listed what the data
+                  can’t measure. All of it was traced to <code translate="no">get_data_quality</code>.
+                </p>
+              </div>
+              <p class="stack" translate="no">Python stdlib · SQLite · Claude / OpenAI tool use · unittest</p>
+              <div class="links">
+                <a class="link-arrow" href="https://github.com/shivu0070/quickcommerce-visibility-pipeline" rel="noopener">Read the Code</a>
+                <a class="link-arrow" href="https://github.com/shivu0070/quickcommerce-visibility-pipeline/blob/main/docs/live_eval/round2_sonnet-5-5.md" rel="noopener">All 25 Judged Answers</a>
+              </div>
             </div>
-            <p class="info">
-              A working toolkit across AI/ML, computer vision, voice AI, OCR and
-              data analytics.
-            </p>
+          </div>
+          <div class="handoff" data-beat="wipe" aria-hidden="true"><div class="handoff-paint"></div></div>
+        </section>
+
+        <!-- 03 Invoice -->
+        <section class="band band-tint" id="case-invoice" aria-labelledby="c3" style="--next: var(--paper)">
+          <div class="wrap band-grid">
+            <div class="band-copy">
+              <header class="case-head-in">
+                <p class="case-n"><span class="case-num" aria-hidden="true">03</span><span class="case-label">Featured project <span class="sr-only">03</span></span></p>
+                <h2 class="case-title" id="c3">Invoice Extractor</h2>
+                <p class="case-sub">PDF in, JSON out, with no code written for any layout.</p>
+              </header>
+
+              <figure class="case-visual inv-visual" data-r="1.08">
+                <div class="doc">
+                  <button class="zoom" type="button" data-full="./assets/work/invoice-input.jpg" data-caption="Input: public TemplateLAB commercial invoice template, page 1.">
+                    <img src="./assets/work/invoice-input.jpg" alt="Public TemplateLAB commercial invoice: header with date 14/08/2023 and number F1000876/23, five product rows, subtotal $485, shipping $100, VAT $117, total $702." width="1054" height="1490" loading="lazy" />
+                  </button>
+                  <span class="region" data-inv-region="head" style="--l: 62.5%; --t: 18.3%; --w: 31.5%; --h: 4.6%" aria-hidden="true"></span>
+                  <span class="region" data-inv-region="items" style="--l: 6.2%; --t: 47.4%; --w: 88%; --h: 28%" aria-hidden="true"></span>
+                  <span class="region" data-inv-region="totals" style="--l: 62%; --t: 76%; --w: 32%; --h: 16.5%" aria-hidden="true"></span>
+                </div>
+                <dl class="inv-fields">
+                  <div data-inv-region="head" style="--i: 0"><dt>invoice_number</dt><dd>F1000876/23</dd></div>
+                  <div data-inv-region="head" style="--i: 1"><dt>invoice_date</dt><dd>14/08/2023</dd></div>
+                  <div data-inv-region="items" style="--i: 2"><dt>rows</dt><dd>5 line items</dd></div>
+                  <div data-inv-region="items" style="--i: 3"><dt>rows[0]</dt><dd>Conveyor Belt 25″ · 2 × $200.00 = $400.00</dd></div>
+                  <div data-inv-region="totals" style="--i: 4"><dt>subtotal</dt><dd>$485.00</dd></div>
+                  <div data-inv-region="totals" style="--i: 5"><dt>tax</dt><dd>$117.00</dd></div>
+                  <div data-inv-region="totals" style="--i: 6"><dt>total</dt><dd>$702.00</dd></div>
+                </dl>
+              </figure>
+
+              <p>
+                A 1B vision model reads the page to markdown and a 3B model structures it. Both fit a 4&nbsp;GB GPU.
+                A 5-model bake-off chose the 3B, because the 7B came last.
+              </p>
+              <p class="result"><span>Held out · n = 24</span>98.6% of extracted values match each PDF’s own text, across 24 invoices in 6 currencies never used for tuning. It doesn’t measure missed values.</p>
+
+              <div class="compare-bar" role="group" aria-label="Highlight part of the invoice">
+                <span class="compare-label">Highlight</span>
+                <button type="button" class="chip" data-region="items" aria-pressed="true">Line items</button>
+                <button type="button" class="chip" data-region="head" aria-pressed="false">Number &amp; date</button>
+                <button type="button" class="chip" data-region="totals" aria-pressed="false">Totals</button>
+              </div>
+<pre class="json" translate="no">{
+  "page": "Commercial-Invoice-Template.pdf#p1",
+  <span class="j" data-inv-region="items">"columns": ["PRODUCT", "HS CODE", "UNITS",
+              "UNIT PRICE", "TOTAL"],
+  "rows": [
+    { "PRODUCT": "Conveyor Belt 25\" Country of origin: US",
+      "HS CODE": "88565.2252", "UNITS": "2",
+      "UNIT PRICE": "$200.00", "TOTAL": "$400.00" },
+    … 4 more rows
+  ],</span>
+  "envelope": {
+    <span class="j" data-inv-region="head">"invoice_number": "F1000876/23",
+    "invoice_date": "14/08/2023",</span>
+    <span class="j" data-inv-region="totals">"subtotal": "$485.00",
+    "discount": "",
+    "tax": "$117.00",
+    "total": "$702.00"</span>
+  }
+}</pre>
+              <p class="fine">
+                Input: public TemplateLAB invoice template, page 1 (<button class="zoom zoom-text" type="button" data-full="./assets/work/invoice-input.jpg" data-caption="Input: public TemplateLAB commercial invoice template, page 1." aria-label="Open the invoice page full size">open full size</button>). Output: the
+                <a href="https://github.com/shivu0070/invoice-extractor/blob/main/examples/Commercial-Invoice-Template.pdf_p1.json" rel="noopener">committed JSON</a>, shortened.
+                The $100 shipping line has no slot in the output schema, so it isn’t extracted.
+              </p>
+              <div class="links">
+                <a class="link-arrow" href="https://github.com/shivu0070/invoice-extractor" rel="noopener">Read the Code &amp; Ablations</a>
+              </div>
+            </div>
+          </div>
+          <div class="handoff" data-beat="wave" aria-hidden="true"><div class="handoff-paint"></div></div>
+        </section>
+
+        <!-- 04 Voice -->
+        <section class="band band-paper" id="case-voice" aria-labelledby="c4">
+          <div class="wrap band-grid">
+            <div class="band-copy">
+              <header class="case-head-in">
+                <p class="case-n"><span class="case-num" aria-hidden="true">04</span><span class="case-label">Featured project <span class="sr-only">04</span></span></p>
+                <h2 class="case-title" id="c4">Local Voice AI</h2>
+                <p class="case-sub">A real-time voice assistant with no cloud calls, on one PC.</p>
+              </header>
+
+              <figure class="case-visual video-visual" data-r="1.774" style="--r: 1.774">
+                <div class="video-frame">
+                  <video controls preload="none" playsinline poster="./assets/work/voice-poster.jpg" width="848" height="478" aria-label="Local Voice AI demo, phone recording of a live session with sound">
+                    <source src="./assets/voice-ai-demo.mp4" type="video/mp4" />
+                  </video>
+                </div>
+              </figure>
+
+              <p>
+                Whisper, Silero VAD, Ollama and Piper over a local LiveKit server. Speech synthesis is pipelined with
+                playback, so sentences follow each other without gaps. The first clause is spoken before the sentence
+                ends. VAD runs on the CPU because the GPU round trip cost more than the model.
+              </p>
+              <div class="key">
+                <p class="key-title"><strong>Phone recording of a live session, 1:48, with sound.</strong></p>
+                <ol class="watch-key">
+                  <li><span translate="no">0:20</span>The browser call view shows each spoken question and the reply as text.</li>
+                  <li><span translate="no">0:44</span>The terminal shows the transcript “Tell me about ocean instead.” followed by <code translate="no">[LLM_FIRST_TOKEN] turn_id=8 first_ms=2328</code>.</li>
+                  <li><span translate="no">1:02</span>Back in the call view, the ocean answer is followed by the next question, on football.</li>
+                </ol>
+              </div>
+              <p class="result">
+                <span>What the timing means</span>
+                Speech must last 0.2&nbsp;s before it interrupts the reply. That is a setting (<code translate="no">BARGE_MIN_SEC</code>), not a measurement.
+                The measured figure is in the terminal: on turn 8, the first model token arrived 2,328&nbsp;ms after the transcript.
+              </p>
+              <p class="stack" translate="no">LiveKit · faster-whisper · Silero VAD · Ollama · Piper · Next.js</p>
+              <a class="link-arrow" href="https://github.com/shivu0070/local-voice-ai" rel="noopener">Read the Code</a>
+            </div>
+          </div>
+        </section>
+
+        <!-- one sticky stage that holds the four visuals on desktop -->
+        <div class="rail">
+          <div class="wrap band-grid">
+            <div class="rail-gap"></div>
+            <div class="stage" id="stage">
+              <div class="wipe-line" aria-hidden="true"></div>
+              <svg class="wave" id="wave" aria-hidden="true" focusable="false"><path d="" /></svg>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= MORE WORK ================= -->
+      <section class="more wrap" data-leaf="approach" aria-labelledby="more-title">
+        <header class="section-head">
+          <h2 class="section-title" id="more-title">More Work</h2>
+          <p class="section-note">Every image opens full size.</p>
+        </header>
+
+        <div class="more-grid">
+          <article class="work">
+            <button class="zoom work-media" type="button" style="--ratio: 1600 / 672" data-full="./assets/work/sft-mix-sweep.jpg" data-caption="Mixing-ratio sweep from the BRIDGE trial write-up.">
+              <img src="./assets/work/sft-mix-sweep.jpg" alt="Chart of goal-detection balanced accuracy against the share of goal data in the SFT mix, alongside the original task score." width="1600" height="672" loading="lazy" />
+              <span class="zoom-hint">Open full size</span>
+            </button>
+            <p class="work-n">05 · SFT &amp; evaluation</p>
+            <h3 class="work-title">LLM Fine-Tuning Trial</h3>
+            <p>Mixed SFT on Qwen2.5-1.5B and Llama-3.2-3B to add goal-setting feedback to a counselling model. It includes a forgetting test and paired-bootstrap significance.</p>
+            <p class="result"><span>Qwen 1.5B, 10% mix</span>Goal-detection balanced accuracy went from 0.639 to 0.808. The original task dropped 0.011.</p>
+            <a class="link-arrow" href="https://github.com/shivu0070/counseling-feedback/tree/bridge-trial/model_training/bridge" rel="noopener">Read the Write-Up</a>
           </article>
 
-          <ul class="skills-list reveal">
-            <li><i class="devicon-python-plain colored"></i><span>Python</span></li>
-            <li><i class="devicon-pandas-original colored"></i><span>Pandas</span></li>
-            <li><i class="devicon-numpy-original colored"></i><span>NumPy</span></li>
-            <li>
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" />
-              <span>scikit-learn</span>
-            </li>
-            <li><i class="devicon-tensorflow-original colored"></i><span>TensorFlow</span></li>
-            <li>
-              <img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Keras_logo.svg" alt="Keras" />
-              <span>Keras</span>
-            </li>
-            <li><i class="devicon-opencv-plain colored"></i><span>OpenCV</span></li>
-            <li>
-              <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Matplotlib_icon.svg" alt="Matplotlib" />
-              <span>Matplotlib</span>
-            </li>
-            <li>
-              <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" alt="Power BI" />
-              <span>Power BI</span>
-            </li>
-            <li><i class="devicon-sqlite-plain colored"></i><span>SQL / SQLite</span></li>
-            <li><i class="devicon-html5-plain colored"></i><span>HTML</span></li>
-            <li><i class="devicon-css3-plain colored"></i><span>CSS</span></li>
-            <li><i class="devicon-javascript-plain colored"></i><span>JavaScript</span></li>
-            <li><i class="devicon-java-plain colored"></i><span>Java</span></li>
-            <li><i class="devicon-git-plain colored"></i><span>Git</span></li>
-            <li><i class="devicon-github-original colored"></i><span>GitHub</span></li>
-          </ul>
-
-          <p class="skill-group-title reveal">AI / ML &amp; Computer Vision</p>
-          <ul class="chip-cloud reveal">
-            <li>Deep Learning</li><li>CNNs</li><li>Object Detection</li>
-            <li>YOLO</li><li>Image Pre-processing</li><li>Video Analytics</li>
-            <li>Supervised &amp; Unsupervised Learning</li><li>Clustering</li>
-            <li>Regression</li><li>AutoML (PyCaret)</li><li>Model Evaluation</li>
-          </ul>
-
-          <p class="skill-group-title reveal">Voice AI · OCR · LLMs</p>
-          <ul class="chip-cloud reveal">
-            <li>LiveKit</li><li>Whisper (STT)</li><li>Piper TTS</li>
-            <li>Local LLMs (Ollama / GGUF)</li><li>Real-time Audio Pipelines</li>
-            <li>Low-latency Streaming</li><li>PaddleOCR</li><li>Tesseract</li>
-            <li>ROI &amp; Contour Detection</li><li>Adaptive Thresholding</li>
-            <li>Structured Data Extraction</li>
-          </ul>
-
-          <p class="skill-group-title reveal">Data Science &amp; Analytics</p>
-          <ul class="chip-cloud reveal">
-            <li>EDA</li><li>Feature Engineering</li><li>Statistical Analysis</li>
-            <li>Correlation Analysis</li><li>RFM Segmentation</li><li>CLTV Modelling</li>
-            <li>Trend Forecasting</li><li>Data Cleaning</li><li>Power BI / Tableau</li>
-            <li>DAX</li><li>SQL</li>
-          </ul>
-        </div>
-      </section>
-
-      <!-- PROJECTS -->
-      <section class="projects-section" id="projects">
-        <div class="container">
-          <article class="reveal">
-            <div class="section-head">
-              <p class="subtitle">My Projects</p>
-              <h2 class="title">Some Things <span class="gradient-text">I Built</span></h2>
+          <article class="work">
+            <div class="work-media diagram" style="--ratio: 1600 / 900" role="img" aria-label="Label redesign: follow_up, order_status and urgent_request merged into status_inquiry; document_query and document_submission merged into document; complaint, confirmation and spam unchanged.">
+              <div class="merge" aria-hidden="true">
+                <div class="merge-row"><span class="from">follow_up · order_status · urgent_request</span><span class="arrow"></span><span class="to">status_inquiry</span></div>
+                <div class="merge-row"><span class="from">document_query · document_submission</span><span class="arrow"></span><span class="to">document</span></div>
+                <div class="merge-row"><span class="from">complaint</span><span class="arrow"></span><span class="to">complaint</span></div>
+                <div class="merge-row"><span class="from">confirmation</span><span class="arrow"></span><span class="to">confirmation</span></div>
+                <div class="merge-row"><span class="from">spam</span><span class="arrow"></span><span class="to">spam</span></div>
+                <p class="merge-note">8 intents → 5, redrawn from the repo’s label merge</p>
+              </div>
             </div>
-            <p class="info">
-              Selected prototypes and public-dataset analyses. Evaluation figures below describe the stated samples; they do not establish production performance.
-            </p>
+            <p class="work-n">06 · NLP · DistilBERT</p>
+            <h3 class="work-title">Hinglish Intent Router</h3>
+            <p>Routes English, Hindi and Hinglish WhatsApp messages. The first 8-intent model scored 16 of 32 on a hand-written smoke test, and 12 of the 16 misses collapsed into <code translate="no">follow_up</code>. The seed data for 3 intents shared the same phrases, so I fixed the labels, not the model.</p>
+            <a class="link-arrow" href="https://github.com/shivu0070/whatsapp-intent-router" rel="noopener">Read the Code</a>
           </article>
 
-          <div class="projects">
-            <article class="project reveal">
-              <div class="project-media"><a href="https://github.com/shivu0070/invoice-extractor" target="_blank" rel="noreferrer" class="project-img" aria-label="Invoice extractor source code"><img src="./assets/invoice-flow.svg" alt="Invoice PDF to LightOnOCR to local language model to JSON" /></a></div>
-              <div class="project-body"><p class="project-index">01</p><h2>Invoice Extractor — Local Document AI</h2><p class="project-tagline">LightOnOCR-2 + llama3.2 · runs on a 4 GB GPU</p>
-              <p>A PDF-to-JSON prototype that replaces layout-specific repair rules with OCR markdown and local language-model parsing. Stage batching limits model swapping on a small GPU. The documented tuning result is <strong>93.9% strict cell accuracy (398/424 cells, 16 pages)</strong>. A separate check matched 98.6% of extracted values to embedded PDF text on 24 unseen sample invoices; it does not measure missing values or extraction completeness.</p>
-              <ul class="tech-stack"><li>Python</li><li>LightOnOCR-2</li><li>Ollama</li><li>JSON</li><li>OpenCV</li></ul>
-              <ul class="project-links"><li><a href="https://github.com/shivu0070/invoice-extractor" target="_blank" rel="noreferrer" data-cursor="hover"><i class="bx bxl-github"></i> Code &amp; evaluation <span class="arrow">→</span></a></li></ul></div>
-            </article>
-            <!-- 01 — Voice AI Agent -->
-            <article class="project reveal">
-              <div class="project-media">
-                <a
-                  href="https://github.com/shivu0070/local-voice-ai"
-                  target="_blank"
-                  rel="noreferrer"
-                  class="project-img"
-                  aria-label="Voice AI Agent project — open repository"
-                >
-                  <video
-                    src="./assets/voice-ai-demo.mp4"
-                    autoplay
-                    muted
-                    loop
-                    playsinline
-                    preload="metadata"
-                    aria-label="Voice AI Agent demo recording"
-                  ></video>
-                </a>
-              </div>
-              <div class="project-body">
-                <p class="project-index">02</p>
-                <h2>Voice AI Agent — Local LLM with Real-Time Speech</h2>
-                <p class="project-tagline">Local speech pipeline · appointment-booking prototype</p>
-                <p>A local voice-assistant prototype using faster-whisper for speech recognition, Silero VAD for turn detection, Ollama for responses and Piper for speech synthesis over LiveKit. Sentence streaming and audio prefetching reduce waiting between chunks. Sub-second barge-in was observed during development; it measures interruption handling, not complete response latency. Repository logs contain text-only response timings across four local models.</p>
-                <ul class="tech-stack">
-                  <li>LiveKit</li><li>Whisper</li><li>Silero VAD</li>
-                  <li>Ollama LLM</li><li>Piper TTS</li><li>Next.js</li><li>Python</li>
-                </ul>
-                <ul class="project-links">
-                  <li>
-                    <a href="https://github.com/shivu0070/local-voice-ai" target="_blank" rel="noreferrer" data-cursor="hover">
-                      <i class="bx bxl-github"></i> GitHub <span class="arrow">→</span>
-                    </a>
-                  </li>
-                </ul>
-              </div>
-            </article>
-
-            <!-- 02 — ALPR — Plate Reader + Frame Classifier -->
-            <article class="project reveal">
-              <div class="project-media">
-                <a
-                  href="https://github.com/shivu0070/alpr-plate-reader"
-                  target="_blank"
-                  rel="noreferrer"
-                  class="project-img"
-                  aria-label="ALPR plate reader project — open repository"
-                >
-                  <img src="./assets/alpr-demo.png" alt="ALPR pipeline detecting and reading license plates in real-time" />
-                </a>
-              </div>
-              <div class="project-body">
-                <p class="project-index">03</p>
-                <h2>ALPR — Real-Time License Plate Reader</h2>
-                <p class="project-tagline">YOLOv8 + SORT + PaddleOCR · documented detector training</p>
-                <p>A video-processing prototype combining vehicle detection, SORT tracking, plate detection and confidence-weighted OCR character voting. The custom YOLOv8s training run used 3,082 training images and 418 validation images; its final log records <strong>97.5% precision and 98.7% mAP@50</strong>. These scores describe plate detection, not complete plate-text accuracy. The repository also includes a separate pretrained plate detector and a companion frame-detection project.</p>
-                <ul class="tech-stack">
-                  <li>YOLOv8</li><li>SORT Tracker</li><li>PaddleOCR</li>
-                  <li>OpenCV</li><li>CUDA</li><li>Python</li>
-                </ul>
-                <ul class="project-links">
-                  <li>
-                    <a href="https://github.com/shivu0070/alpr-plate-reader" target="_blank" rel="noreferrer" data-cursor="hover">
-                      <i class="bx bxl-github"></i> Plate Reader <span class="arrow">→</span>
-                    </a>
-                  </li>
-                  <li>
-                    <a href="https://github.com/shivu0070/number_plate-frame-checker" target="_blank" rel="noreferrer" data-cursor="hover">
-                      <i class="bx bxl-github"></i> Frame Classifier <span class="arrow">→</span>
-                    </a>
-                  </li>
-                </ul>
-              </div>
-            </article>
-
-            <!-- 03 — WhatsApp Intent Router (Hinglish NLP) -->
-            <article class="project reveal">
-              <div class="project-media">
-                <a
-                  href="https://github.com/shivu0070/whatsapp-intent-router"
-                  target="_blank"
-                  rel="noreferrer"
-                  class="project-img"
-                  aria-label="WhatsApp intent router project — open repository"
-                >
-                  <img src="./assets/whatsapp-confusion.png" alt="Sample validation confusion matrix for the WhatsApp intent router" style="object-fit: contain; background: #fff;" />
-                </a>
-              </div>
-              <div class="project-body">
-                <p class="project-index">04</p>
-                <h2>WhatsApp Intent Router — Hinglish NLP Classifier</h2>
-                <p class="project-tagline">Five intents · English and Hinglish · DistilBERT</p>
-                <p>A DistilBERT prototype that routes English and Hinglish messages into complaint, confirmation, document, spam and status-inquiry workflows. I redesigned an eight-intent taxonomy to resolve overlapping labels, then applied targeted seed augmentation and class-weighted training. The repository documents the iterations, training process and development evaluation.</p>
-                <ul class="tech-stack">
-                  <li>DistilBERT</li><li>HuggingFace</li><li>PyTorch</li>
-                  <li>NLP</li><li>Class Weighting</li><li>Python</li>
-                </ul>
-                <ul class="project-links">
-                  <li>
-                    <a href="https://github.com/shivu0070/whatsapp-intent-router" target="_blank" rel="noreferrer" data-cursor="hover">
-                      <i class="bx bxl-github"></i> GitHub <span class="arrow">→</span>
-                    </a>
-                  </li>
-                </ul>
-              </div>
-            </article>
-
-            <!-- 04 — Consignment Note OCR -->
-            <article class="project reveal">
-              <div class="project-media">
-                <a
-                  href="https://github.com/shivu0070/consignment-note-ocr"
-                  target="_blank"
-                  rel="noreferrer"
-                  class="project-img"
-                  aria-label="Consignment note OCR project — open repository"
-                >
-                  <img src="./assets/ocr-boxes.png" alt="OCR bounding boxes overlaid on a dispatch note showing extracted value regions" style="object-position: center top;" />
-                </a>
-              </div>
-              <div class="project-body">
-                <p class="project-index">05</p>
-                <h2>Consignment Note OCR — Document Intelligence</h2>
-                <p class="project-tagline">Fixed-layout OCR · seven-field sample · CPU inference</p>
-                <p>A PaddleOCR and OpenCV prototype that converts consignment notes into structured JSON. YAML-defined regions scale with image dimensions for the same document layout. The documented sample extracted <strong>7/7 fields in about 10 seconds on CPU</strong>; this is a sample result, not a cross-layout benchmark. Includes batch processing, logging, region tests and a placement-preview tool.</p>
-                <ul class="tech-stack">
-                  <li>PaddleOCR</li><li>OpenCV</li><li>PyYAML</li>
-                  <li>JSON</li><li>Batch Processing</li><li>Python</li>
-                </ul>
-                <ul class="project-links">
-                  <li>
-                    <a href="https://github.com/shivu0070/consignment-note-ocr" target="_blank" rel="noreferrer" data-cursor="hover">
-                      <i class="bx bxl-github"></i> GitHub <span class="arrow">→</span>
-                    </a>
-                  </li>
-                </ul>
-              </div>
-            </article>
-
-            <!-- 05 — Autonomous Dev Team -->
-            <article class="project reveal">
-              <div class="project-media">
-                <a
-                  href="https://github.com/shivu0070/autonomous-dev-team"
-                  target="_blank"
-                  rel="noreferrer"
-                  class="project-img"
-                  aria-label="Autonomous Dev Team project — open repository"
-                >
-                  <img src="./assets/autonomous-dev-team.jpg" alt="AniHigh — a full anime-discovery web app autonomously built and QA-verified by the agent team" style="object-position: center top;" />
-                </a>
-              </div>
-              <div class="project-body">
-                <p class="project-index">06</p>
-                <h2>Autonomous Dev Team — AI Software Delivery</h2>
-                <p class="project-tagline">Three published showcases · 53/53 recorded acceptance checks</p>
-                <p>An experimental orchestration system using Claude Code agents for planning, architecture, implementation and an independent evaluator. The evaluator runs browser checks with Playwright and reviews screenshots without editing application code. Published records for MediBook, FeedbackWall and AniHigh report <strong>53/53 acceptance checks</strong> after iteration. Each build includes task-specific acceptance criteria and evaluation records. FleetView exposes build progress and transcripts.</p>
-                <ul class="tech-stack">
-                  <li>Multi-Agent Orchestration</li><li>Claude Code</li><li>Playwright</li>
-                  <li>Vision QA</li><li>React</li><li>Express</li><li>Node.js</li><li>Python</li>
-                </ul>
-                <ul class="project-links">
-                  <li>
-                    <a href="https://github.com/shivu0070/autonomous-dev-team" target="_blank" rel="noreferrer" data-cursor="hover">
-                      <i class="bx bxl-github"></i> GitHub <span class="arrow">→</span>
-                    </a>
-                  </li>
-                </ul>
-              </div>
-            </article>
-
-            <!-- 06 — RC Extractor (Indian Vehicle Documents) -->
-            <article class="project reveal">
-              <div class="project-media">
-                <a
-                  href="https://github.com/shivu0070/rc_extractor_indian"
-                  target="_blank"
-                  rel="noreferrer"
-                  class="project-img"
-                  aria-label="RC extractor for Indian vehicle documents — open repository"
-                >
-                  <img src="./assets/rc-streamlit.png" alt="Streamlit UI auto-filling fields extracted from an Indian Vehicle RC document" />
-                </a>
-              </div>
-              <div class="project-body">
-                <p class="project-index">07</p>
-                <h2>RC Extractor — Indian Vehicle Documents</h2>
-                <p class="project-tagline">Ordered token extraction · confidence-based review flags</p>
-                <p>A rule-based prototype for Indian vehicle registration certificates. PaddleOCR feeds an ordered pool of field detectors: stricter patterns reserve tokens before broader patterns inspect what remains. A Streamlit interface and batch CSV mode support inspection. AUTO_APPROVED and MANUAL_REVIEW are heuristic workflow labels; confidence thresholds are not calibrated probabilities of correctness.</p>
-                <ul class="tech-stack">
-                  <li>PaddleOCR</li><li>Rule-Based NLP</li><li>Streamlit</li>
-                  <li>Pattern Matching</li><li>Python</li><li>Pandas</li>
-                </ul>
-                <ul class="project-links">
-                  <li>
-                    <a href="https://github.com/shivu0070/rc_extractor_indian" target="_blank" rel="noreferrer" data-cursor="hover">
-                      <i class="bx bxl-github"></i> GitHub <span class="arrow">→</span>
-                    </a>
-                  </li>
-                </ul>
-              </div>
-            </article>
-
-            <!-- 06 — Attention & Engagement Monitor -->
-            <article class="project reveal">
-              <div class="project-media">
-                <a
-                  href="https://github.com/shivu0070/attention_system"
-                  target="_blank"
-                  rel="noreferrer"
-                  class="project-img"
-                  aria-label="Attention and engagement monitor project — open repository"
-                >
-                  <img src="./assets/attention-demo.png" alt="Attention monitor: side-by-side LOOKING_AWAY (52° yaw) vs ATTENTIVE state detection with live overlays" />
-                </a>
-              </div>
-              <div class="project-body">
-                <p class="project-index">08</p>
-                <h2>Head-Pose Video Monitor</h2>
-                <p class="project-tagline">MediaPipe FaceMesh + solvePnP · head-pose heuristics</p>
-                <p>An offline, single-face video prototype that estimates head pose using MediaPipe landmarks and OpenCV solvePnP. Configurable yaw, pitch and duration thresholds produce temporally smoothed posture labels, annotated video and CSV summaries. These labels describe head-position heuristics; they are not validated measurements of attention, engagement or productivity.</p>
-                <ul class="tech-stack">
-                  <li>MediaPipe</li><li>OpenCV</li><li>solvePnP</li>
-                  <li>Head-Pose Estimation</li><li>NumPy</li><li>Python</li>
-                </ul>
-                <ul class="project-links">
-                  <li>
-                    <a href="https://github.com/shivu0070/attention_system" target="_blank" rel="noreferrer" data-cursor="hover">
-                      <i class="bx bxl-github"></i> GitHub <span class="arrow">→</span>
-                    </a>
-                  </li>
-                </ul>
-              </div>
-            </article>
-
-            <!-- 07 — Fruit & Vegetable CNN -->
-            <article class="project reveal">
-              <div class="project-media">
-                <a
-                  href="https://github.com/shivu0070/FARMSENSE"
-                  target="_blank"
-                  rel="noreferrer"
-                  class="project-img"
-                  aria-label="Fruit and vegetable image classifier — open repository"
-                >
-                  <img src="./assets/vegies.jpg" alt="Fruit and vegetable image classification project" />
-                </a>
-              </div>
-              <div class="project-body">
-                <p class="project-index">09</p>
-                <h2>FARMSENSE — Fruit &amp; Vegetable CNN</h2>
-                <p class="project-tagline">36 image classes · 92.88% notebook validation accuracy</p>
-                <p>A learning project using a TensorFlow / Keras CNN to classify 36 fruit and vegetable categories. The notebook covers loading image directories, resizing RGB inputs to 64 × 64, training and validation. Its final epoch records 92.88% validation accuracy after 32 epochs; this is a notebook result on the project split.</p>
-                <ul class="tech-stack">
-                  <li>TensorFlow</li><li>Keras</li><li>CNN</li>
-                  <li>NumPy</li><li>Matplotlib</li><li>Python</li>
-                </ul>
-                <ul class="project-links">
-                  <li>
-                    <a href="https://github.com/shivu0070/FARMSENSE" target="_blank" rel="noreferrer" data-cursor="hover">
-                      <i class="bx bxl-github"></i> GitHub <span class="arrow">→</span>
-                    </a>
-                  </li>
-                </ul>
-              </div>
-            </article>
-
-            <!-- 08 — Customer Segmentation & CLTV -->
-            <article class="project reveal">
-              <div class="project-media">
-                <a
-                  href="https://github.com/shivu0070/Data-analysis"
-                  target="_blank"
-                  rel="noreferrer"
-                  class="project-img"
-                  aria-label="Customer segmentation and CLTV dashboard — open repository"
-                >
-                  <img src="./assets/analysis1.png" alt="Customer segmentation and CLTV dashboard" />
-                </a>
-              </div>
-              <div class="project-body">
-                <p class="project-index">10</p>
-                <h2>Customer Segmentation &amp; CLTV Prediction</h2>
-                <p class="project-tagline">Public UCI Online Retail dataset · RFM and CLTV</p>
-                <p>An exploratory customer-segmentation project covering 4,300+ customers in the public UCI Online Retail dataset. Python and SQL support cleaning, recency/frequency/monetary features and CLTV analysis; Power BI presents the segments and purchase patterns. This is dataset analysis, for exploring customer behaviour and potential targeting strategies.</p>
-                <ul class="tech-stack">
-                  <li>Python</li><li>SQL</li><li>Scikit-learn</li>
-                  <li>Power BI</li><li>DAX</li><li>Pandas</li>
-                </ul>
-                <ul class="project-links">
-                  <li>
-                    <a href="https://github.com/shivu0070/Data-analysis" target="_blank" rel="noreferrer" data-cursor="hover">
-                      <i class="bx bxl-github"></i> GitHub <span class="arrow">→</span>
-                    </a>
-                  </li>
-                </ul>
-              </div>
-            </article>
-
-            <!-- 09 — Supply Chain Analytics -->
-            <article class="project reveal">
-              <div class="project-media">
-                <a
-                  href="https://github.com/shivu0070/Data-analysis"
-                  target="_blank"
-                  rel="noreferrer"
-                  class="project-img"
-                  aria-label="Supply chain analytics dashboard — open repository"
-                >
-                  <img src="./assets/analysis2.png" alt="Supply chain analytics and delivery optimization dashboard" />
-                </a>
-              </div>
-              <div class="project-body">
-                <p class="project-index">11</p>
-                <h2>Supply Chain &amp; Delivery Analysis</h2>
-                <p class="project-tagline">Public DataCo dataset · 180K+ orders · Power BI</p>
-                <p>An analysis of the public DataCo Supply Chain dataset using Python, SQLite and Power BI. Explores late-delivery patterns, shipping modes, product categories and revenue trends across 180K+ orders. The dashboard surfaces late-delivery patterns by shipping mode and category for further investigation.</p>
-                <ul class="tech-stack">
-                  <li>Python</li><li>Pandas</li><li>SQLite</li>
-                  <li>Power BI</li><li>DAX</li><li>Feature Engineering</li>
-                </ul>
-                <ul class="project-links">
-                  <li>
-                    <a href="https://github.com/shivu0070/Data-analysis" target="_blank" rel="noreferrer" data-cursor="hover">
-                      <i class="bx bxl-github"></i> GitHub <span class="arrow">→</span>
-                    </a>
-                  </li>
-                </ul>
-              </div>
-            </article>
-
-            <!-- 10 — Cake Shop (frontend) -->
-            <article class="project reveal">
-              <div class="project-media">
-                <a
-                  href="https://github.com/shivu0070/webdev"
-                  target="_blank"
-                  rel="noreferrer"
-                  class="project-img"
-                  aria-label="Cake shop website — open repository"
-                >
-                  <img src="./assets/cake.png" alt="Cake shop website" />
-                </a>
-              </div>
-              <div class="project-body">
-                <p class="project-index">12</p>
-                <h2>Cake Shop — Frontend Website</h2>
-                <p class="project-tagline">HTML / CSS / JavaScript · frontend demonstration</p>
-                <p>A frontend learning project for a cake-shop website, including product browsing, cart interactions and checkout screens. The demo covers product browsing and cart-to-checkout interface flows.</p>
-                <ul class="tech-stack">
-                  <li>HTML</li><li>CSS</li><li>JavaScript</li>
-                  <li>Responsive Design</li><li>localStorage</li>
-                </ul>
-                <ul class="project-links">
-                  <li>
-                    <a href="https://github.com/shivu0070/webdev" target="_blank" rel="noreferrer" data-cursor="hover">
-                      <i class="bx bxl-github"></i> GitHub <span class="arrow">→</span>
-                    </a>
-                  </li>
-                </ul>
-              </div>
-            </article>
-
-          </div>
-        </div>
-      </section>
-
-      <!-- EDUCATION -->
-      <section class="education" id="education">
-        <div class="container">
-          <article class="reveal">
-            <div class="section-head">
-              <p class="subtitle">Education</p>
-              <h2 class="title">My Academic <span class="gradient-text">Background</span></h2>
+          <article class="work">
+            <button class="zoom work-media" type="button" style="--ratio: 869 / 747" data-full="./assets/work/alpr-demo.jpg" data-caption="ALPR output frame: plate boxes with the voted plate text per tracked vehicle.">
+              <img src="./assets/work/alpr-demo.jpg" alt="Traffic frame annotated with plate boxes and the voted plate text above each tracked vehicle." width="869" height="747" loading="lazy" />
+              <span class="zoom-hint">Open full size</span>
+            </button>
+            <p class="work-n">07 · Vision · tracking</p>
+            <h3 class="work-title">Licence Plate Reader</h3>
+            <p>YOLOv8 vehicles, SORT tracking, a plate detector and PaddleOCR. Confidence-weighted voting per character across frames stops the read from flickering. A companion model checks plates for decorative frames.</p>
+            <p class="result"><span>Separate detector run</span>98.7% mAP@50 on 418 validation images. That measures plate boxes, not text reads.</p>
+            <div class="links">
+              <a class="link-arrow" href="https://github.com/shivu0070/alpr-plate-reader" rel="noopener">Plate Reader</a>
+              <a class="link-arrow" href="https://github.com/shivu0070/number_plate-frame-checker" rel="noopener">Frame Checker</a>
             </div>
           </article>
-          <div class="education-row">
-            <div class="education-item reveal" style="--delay: 0ms">
-              <p class="subtitle" style="border: 0; background: none; padding: 0">Aug 2023 — Aug 2025</p>
-              <strong>MCA — Artificial Intelligence &amp; Machine Learning</strong>
-              <p>Chandigarh University, India</p>
-            </div>
-            <div class="education-item reveal" style="--delay: 120ms">
-              <p class="subtitle" style="border: 0; background: none; padding: 0">Jul 2020 — Jul 2023</p>
-              <strong>BCA — Bachelor of Computer Applications</strong>
-              <p>VGC, HPU — Mandi, India</p>
-            </div>
-          </div>
-        </div>
-      </section>
 
-      <!-- CERTIFICATIONS -->
-      <section class="certifications" id="certifications">
-        <div class="container">
-          <article class="reveal">
-            <div class="section-head">
-              <p class="subtitle">Certifications</p>
-              <h2 class="title">My <span class="gradient-text">Certifications</span></h2>
-            </div>
-            <p class="info">
-              A few certifications I've earned along the way to sharpen my
-              skills.
-            </p>
+          <article class="work">
+            <button class="zoom work-media" type="button" style="--ratio: 1488 / 837" data-full="./assets/work/rc-ui.jpg" data-caption="RC extractor Streamlit form, with personal fields redacted.">
+              <img src="./assets/work/rc-ui.jpg" alt="Streamlit RC auto-fill form with an auto-approved banner and redacted field values." width="1488" height="837" loading="lazy" />
+              <span class="zoom-hint">Open full size</span>
+            </button>
+            <p class="work-n">08 · Document AI</p>
+            <h3 class="work-title">Vehicle RC Extractor</h3>
+            <p>Fields from Indian registration certificates. Detectors run strictest-first over an immutable token pool, so the loose engine-number pattern can’t steal a chassis number. Weak fields go to manual review instead of being guessed.</p>
+            <a class="link-arrow" href="https://github.com/shivu0070/rc_extractor_indian" rel="noopener">Read the Code</a>
           </article>
 
-          <div class="certifications-grid">
-            <div class="certification-item reveal" style="--delay: 0ms">
-              <img src="./assets/pyhton.png" alt="Python 3 Programming certificate" class="certificate-image" />
-              <div class="certificate-details">
-                <h3>Python 3 Programming</h3>
-                <p>Issued by: Coursera</p>
-                <p>Python basics, functions, OOP, Pillow, Tesseract &amp; OpenCV</p>
-              </div>
+          <article class="work">
+            <div class="work-media pair" style="--ratio: 1600 / 1100">
+              <button class="zoom" type="button" data-full="./assets/work/consignment-boxes.jpg" data-caption="Consignment note sample with the configured value regions drawn in green.">
+                <img src="./assets/work/consignment-boxes.jpg" alt="Scanned consignment note with green rectangles around each configured value field." width="1092" height="1440" loading="lazy" />
+                <span class="zoom-hint">Open</span>
+              </button>
+<pre class="json json-sm" translate="no">{ "source": "sample.jpeg",
+  "fields": {
+    "consignment_no": "250",
+    "date": "12/05/2024",
+    "from": "Jamnagar",
+    "to": "Hazira,Surat",
+    "truck_no": "GJ12AT5678",
+    "invoice": "INV/24-25/1123",
+    "declared_value": "4.75.000/-"
+  } }</pre>
             </div>
+            <p class="work-n">09 · OCR</p>
+            <h3 class="work-title">Consignment Note OCR</h3>
+            <p>YAML-defined regions scale with the scan’s resolution, then PaddleOCR reads each strip and a regex cleans it. It has mocked unit tests. This is one layout and one sample, extracting 7 of 7 fields.</p>
+            <a class="link-arrow" href="https://github.com/shivu0070/consignment-note-ocr" rel="noopener">Read the Code</a>
+          </article>
 
-            <div class="certification-item reveal" style="--delay: 120ms">
-              <img src="./assets/web.png" alt="Web Development Bootcamp certificate" class="certificate-image" />
-              <div class="certificate-details">
-                <h3>Web Development Bootcamp</h3>
-                <p>Issued by: Udemy</p>
-                <p>HTML / CSS, JavaScript, SQL &amp; Git — web foundations</p>
-                <a
-                  href="http://ude.my/UC-d10e4ae1-6c2b-4399-ba92-2958c569f959"
-                  target="_blank"
-                  rel="noreferrer"
-                  data-cursor="hover"
-                  >View Certificate <span class="arrow">→</span></a
-                >
-              </div>
-            </div>
+          <article class="work">
+            <button class="zoom work-media" type="button" style="--ratio: 1200 / 900" data-full="./assets/work/head-pose.jpg" data-caption="Head-pose overlay: LOOKING_AWAY at yaw 52.2°, ATTENTIVE at yaw 2.9°.">
+              <img src="./assets/work/head-pose.jpg" alt="Two frames with overlays: LOOKING_AWAY with yaw 52.2 degrees, and ATTENTIVE with yaw 2.9 degrees." width="1200" height="900" loading="lazy" />
+              <span class="zoom-hint">Open full size</span>
+            </button>
+            <p class="work-n">10 · Pose · video</p>
+            <h3 class="work-title">Head-Pose Video Monitor</h3>
+            <p>MediaPipe FaceMesh landmarks and a 6-point <code translate="no">solvePnP</code> give yaw and pitch. Temporal rules turn them into states with CSV interval summaries. The labels are heuristics, not validated attention measures.</p>
+            <a class="link-arrow" href="https://github.com/shivu0070/attention_system" rel="noopener">Read the Code</a>
+          </article>
 
-            <div class="certification-item reveal" style="--delay: 240ms">
-              <img src="./assets/java.png" alt="Java Programming certificate" class="certificate-image" />
-              <div class="certificate-details">
-                <h3>Java Programming</h3>
-                <p>Issued by: Udemy</p>
-                <p>Java basics, DSA, JDBC, Spring Boot &amp; debugging</p>
-                <a
-                  href="http://ude.my/UC-ad29eab0-c7cc-45f6-86d7-dcbb9477fc6d"
-                  target="_blank"
-                  rel="noreferrer"
-                  data-cursor="hover"
-                  >View Certificate <span class="arrow">→</span></a
-                >
-              </div>
+          <article class="work work-wide">
+            <div class="work-media pair pair-even" style="--ratio: 2300 / 640">
+              <button class="zoom" type="button" data-full="./assets/work/rfm-cltv.jpg" data-caption="Power BI: RFM segments and CLTV, UCI Online Retail dataset.">
+                <img src="./assets/work/rfm-cltv.jpg" alt="Power BI dashboard: 4,372 customers segmented into Champions, Loyal, Potential and At Risk, with CLTV per segment." width="1128" height="626" loading="lazy" />
+                <span class="zoom-hint">Open</span>
+              </button>
+              <button class="zoom" type="button" data-full="./assets/work/supply-chain.jpg" data-caption="Power BI: DataCo supply-chain revenue, delivery status and shipping mode.">
+                <img src="./assets/work/supply-chain.jpg" alt="Power BI dashboard: revenue by year, delivery status breakdown, benefit per order by shipping mode, and a customer map." width="1142" height="639" loading="lazy" />
+                <span class="zoom-hint">Open</span>
+              </button>
             </div>
+            <p class="work-n">11 · SQL · Power BI</p>
+            <h3 class="work-title">Analytics</h3>
+            <p>RFM and CLTV segmentation of 4,300+ customers from the UCI Online Retail dataset, and late-delivery analysis of 180K+ DataCo supply-chain orders. Dashboard figures were checked against SQL.</p>
+            <a class="link-arrow" href="https://github.com/shivu0070/Data-analysis" rel="noopener">See the Files</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- ================= APPROACH ================= -->
+      <section class="approach" data-sheet data-scroll="1 0.4" id="approach" aria-labelledby="approach-title">
+        <div class="wrap">
+          <header class="section-head">
+            <h2 class="section-title" id="approach-title">How I Work</h2>
+          </header>
+          <div class="principles">
+            <article class="principle" style="--i: 0">
+              <span class="p-n" aria-hidden="true">i.</span>
+              <h3>Change what the model can do, not just what it’s told.</h3>
+              <p>The PM agent was told to ask questions and never did. So I split its run into a planning phase that physically cannot build. Prompt policy lost, and the structural constraint worked.</p>
+            </article>
+            <article class="principle" style="--i: 1">
+              <span class="p-n" aria-hidden="true">ii.</span>
+              <h3>Report the number that could embarrass you.</h3>
+              <p>The invoice README shows a plain parser beating my LLM step by 12 cells, and a 7B model losing to a 3B. A result is only useful with its method next to it.</p>
+            </article>
+            <article class="principle" style="--i: 2">
+              <span class="p-n" aria-hidden="true">iii.</span>
+              <h3>Make failures easy to tell apart.</h3>
+              <p>OCR errors and parsing errors need different fixes, so the pipeline keeps the markdown between them. “Not carried” is not 0%, and a partial day is labelled, not averaged in.</p>
+            </article>
           </div>
         </div>
       </section>
 
-      <!-- CONTACT -->
-      <section class="contact" id="contact">
-        <div class="container reveal">
-          <div class="section-head" style="align-items: center; text-align: center">
-            <p class="subtitle">Have a role? Or just want to connect?</p>
-            <h2 class="title">Let's <span class="gradient-text">Work Together</span></h2>
-          </div>
-          <p class="info" style="text-align: center">
-            Open to AI/ML Engineer &amp; Data Scientist roles. Reach out if
-            you're hiring, want to collaborate, or think we could build something
-            great together.
-          </p>
+      <!-- ================= EXPERIENCE ================= -->
+      <section class="experience wrap" data-leaf="contact" id="experience" aria-labelledby="exp-title">
+        <header class="section-head">
+          <h2 class="section-title" id="exp-title">Experience</h2>
+          <a class="link-arrow" href="./assets/ShivanshThakur_CV.pdf" download>Download CV</a>
+        </header>
+        <ol class="timeline">
+          <li class="job">
+            <div class="job-when"><span>Dec 2025 — Present</span><span class="job-where">On-site, India</span></div>
+            <div class="job-what">
+              <h3>Jr. Data Scientist, AI Engineering</h3>
+              <p class="job-org">Harij Softech Solutions</p>
+              <ul>
+                <li>Built an offline medical-PDF splitter with Qwen2.5-VL-7B. Internal evaluation recorded 97.2% correct page routing across 281 pages in 18 documents.</li>
+                <li>Built an HR-policy retrieval prototype on Ollama and FAISS that answers from sources and falls back to “ask HR” when unsure.</li>
+                <li>Built FastAPI and PostgreSQL services for resume-scoring and recommendation prototypes.</li>
+                <li>Built the invoice extractor, plate reader, RC extractor and voice assistant shown above.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="job">
+            <div class="job-when"><span>6-month internship</span><span class="job-where">Remote</span></div>
+            <div class="job-what">
+              <h3>Data Scientist Intern</h3>
+              <p class="job-org">Analytics Career Connect</p>
+              <ul><li>Supply-chain and retail analysis in Python, SQL and Power BI on public datasets, with dashboard figures checked against SQL.</li></ul>
+            </div>
+          </li>
+          <li class="job">
+            <div class="job-when"><span>2023 — 2025</span><span class="job-where">Punjab, India</span></div>
+            <div class="job-what"><h3>MCA, Artificial Intelligence &amp; Machine Learning</h3><p class="job-org">Chandigarh University</p></div>
+          </li>
+          <li class="job">
+            <div class="job-when"><span>2020 — 2023</span><span class="job-where">Mandi, India</span></div>
+            <div class="job-what"><h3>BCA, Computer Applications</h3><p class="job-org">VGC, Himachal Pradesh University</p></div>
+          </li>
+        </ol>
+      </section>
 
-          <div class="contact-methods">
-            <a href="mailto:shivanshthakur1708@gmail.com" data-cursor="hover">
-              <i class="bx bx-envelope"></i> shivanshthakur1708@gmail.com
-            </a>
-            <a href="tel:+917018213168" data-cursor="hover">
-              <i class="bx bx-phone"></i> +91 70182 13168
-            </a>
-            <a href="https://www.linkedin.com/in/shivansh-thakur1708/" target="_blank" rel="noreferrer" data-cursor="hover">
-              <i class="bx bxl-linkedin"></i> linkedin.com/in/shivansh-thakur1708
-            </a>
-            <span><i class="bx bx-map"></i> Mandi, Himachal Pradesh, India</span>
-          </div>
-
-          <a href="mailto:shivanshthakur1708@gmail.com" class="mail-link" data-cursor="hover">
-            <i class="bx bx-paper-plane"></i> Get in touch <span class="arrow">→</span>
-          </a>
+      <!-- ================= CONTACT ================= -->
+      <section class="contact" data-sheet data-scroll="1 0.3" id="contact" aria-labelledby="contact-title">
+        <div class="wrap">
+          <p class="kicker">Contact</p>
+          <h2 class="contact-title" id="contact-title"><span class="ln" style="--i: 0"><span>Hiring for AI engineering?</span></span><span class="ln" style="--i: 1"><span><em>Let’s talk.</em></span></span></h2>
+          <a class="contact-mail" href="mailto:shivanshthakur1708@gmail.com" translate="no">shivanshthakur1708@gmail.com</a>
+          <ul class="contact-links">
+            <li><a class="link-arrow" href="https://www.linkedin.com/in/shivansh-thakur1708" rel="noopener">LinkedIn</a></li>
+            <li><a class="link-arrow" href="https://github.com/shivu0070" rel="noopener">GitHub</a></li>
+            <li><a class="link-arrow" href="./assets/ShivanshThakur_CV.pdf" download>Download CV</a></li>
+            <li><a class="link-arrow" href="tel:+917018213168">+91 70182 13168</a></li>
+          </ul>
         </div>
+        <footer class="footer wrap">
+          <span>© <span id="year">2026</span> Shivansh Thakur</span>
+          <span>Mandi, Himachal Pradesh</span>
+          <a href="#top">Back to Top</a>
+        </footer>
       </section>
     </main>
 
-    <footer class="footer">
-      <div class="container">
-        <p>&copy; <span id="date"></span> Shivansh Thakur — AI/ML Engineer &amp; Data Scientist · Mandi, H.P.</p>
-        <div class="footer-links">
-          <ul>
-            <li>
-              <a
-                href="https://github.com/shivu0070"
-                rel="noreferrer"
-                target="_blank"
-                aria-label="GitHub profile"
-              >
-                <i class="bx bxl-github icon-animate"></i>
-              </a>
-            </li>
-            <li>
-              <a
-                href="https://www.linkedin.com/in/shivansh-thakur1708/"
-                rel="noreferrer"
-                target="_blank"
-                aria-label="LinkedIn profile"
-              >
-                <i class="bx bxl-linkedin icon-animate"></i>
-              </a>
-            </li>
-            <li>
-              <a
-                href="mailto:shivanshthakur1708@gmail.com"
-                aria-label="Email Shivansh"
-              >
-                <i class="bx bx-envelope icon-animate"></i>
-              </a>
-            </li>
-          </ul>
-          <a href="#top" class="top" data-cursor="hover">
-            <p class="scroll">scroll <span>to top</span></p>
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              width="22"
-              height="22"
-              viewBox="0 0 24 24"
-              style="fill: currentColor"
-              aria-hidden="true"
-            >
-              <path d="m6.293 11.293 1.414 1.414L12 8.414l4.293 4.293 1.414-1.414L12 5.586z"></path>
-              <path d="m6.293 16.293 1.414 1.414L12 13.414l4.293 4.293 1.414-1.414L12 10.586z"></path>
-            </svg>
-          </a>
-        </div>
-      </div>
-    </footer>
+    <dialog class="lightbox" id="lightbox" aria-label="Full-size image">
+      <figure>
+        <img id="lightboxImg" src="" alt="" />
+        <figcaption id="lightboxCap"></figcaption>
+      </figure>
+      <button class="lightbox-close" type="button" id="lightboxClose" aria-label="Close full-size image">
+        <span aria-hidden="true">×</span>
+      </button>
+    </dialog>
   </body>
 </html>
